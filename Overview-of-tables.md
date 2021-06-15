@@ -11,6 +11,7 @@ Each row in the `ships` table represents a specific ship on a given date, there 
 
 # Issues
 **Note: You do not need to edit this table for adding information in most cases.**
+
 Each row in the `issues` table represents a mistake reported by the users through the report button on the Web App.
 * `id` - (Integer) An auto-assigned, unique ID number
 * `content` - (String) The content of the report.
