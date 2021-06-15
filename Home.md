@@ -12,4 +12,5 @@ The DB will assign an `id` automatically. Refer to [Overview of tables#publicati
 
 Remember to write the changes to the DB. If you close the database without writing changes, all your hard work will have been for nothing.
 
+# Description for Thomas-Cook database
 Description of the DB's tables and their columns, see [Overview of tables](https://github.com/eba-diary/Travelogues-db-conversion/wiki/Overview-of-tables).
