@@ -1,7 +1,15 @@
 Welcome to the Thomas-Cook wiki!
 
-Before editing the database of Thomas-Cook Passenger lists, please read through this wiki and follow the corresponding steps.
+Before editing the database of Thomas-Cook Passenger lists, please read through the description for each column and follow the step below.
 
-If you want to add a new publication, see [How to add a new publication (with authors)](https://github.com/eba-diary/Travelogues-db-conversion/wiki/How-to-add-a-new-publication-(with-authors)).
+# Add a row to the ships table
+With the `name`, `date` and `lists` for a new record of passenger list, run the command in any DB Browser
+ 
+`INSERT INTO ships (name, date, lists)
+VALUES( value1,	value2, value3);`
 
-If you want a description of the DB's tables and their columns, see [Overview of tables](https://github.com/eba-diary/Travelogues-db-conversion/wiki/Overview-of-tables).
+The DB will assign an `id` automatically. Refer to [Overview of tables#publications](https://github.com/eba-diary/Travelogues-db-conversion/wiki/Overview-of-tables#publications) for a description of each column.
+
+Remember to write the changes to the DB. If you close the database without writing changes, all your hard work will have been for nothing.
+
+Description of the DB's tables and their columns, see [Overview of tables](https://github.com/eba-diary/Travelogues-db-conversion/wiki/Overview-of-tables).
