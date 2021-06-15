@@ -8,7 +8,7 @@ With the `name`, `date` and `lists` for a new record of passenger list, run the 
 `INSERT INTO ships (name, date, lists)
 VALUES( value1,	value2, value3);`
 
-The DB will assign an `id` automatically. Refer to [Overview of tables#publications](https://github.com/eba-diary/Travelogues-db-conversion/wiki/Overview-of-tables#publications) for a description of each column.
+The DB will assign an `id` automatically. Refer to [Overview of tables](https://github.com/eba-diary/Thomas-Cook/wiki/Overview-of-tables) for a description of each column.
 
 Remember to write the changes to the DB. If you close the database without writing changes, all your hard work will have been for nothing.
 
